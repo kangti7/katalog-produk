@@ -1,0 +1,45 @@
+.footer {
+  margin-top: 4rem;
+  padding: 2.5rem 0 2rem;
+  border-top: 1px solid var(--border);
+  background: var(--surface);
+}
+
+.inner {
+  display: grid;
+  grid-template-columns: 1.4fr 1fr auto;
+  gap: 2rem;
+  align-items: start;
+}
+
+.inner strong {
+  font-size: 1.1rem;
+}
+
+.inner p {
+  margin: 0.5rem 0 0;
+  font-size: 0.85rem;
+}
+
+.links {
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+  font-size: 0.88rem;
+}
+
+.links a:hover {
+  color: var(--primary);
+}
+
+.copy {
+  align-self: end;
+  font-size: 0.8rem;
+}
+
+@media (max-width: 760px) {
+  .inner {
+    grid-template-columns: 1fr;
+    gap: 1.25rem;
+  }
+}

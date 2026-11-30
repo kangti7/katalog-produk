@@ -1,0 +1,59 @@
+.pagination {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-top: 2rem;
+}
+
+.pages {
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+.page,
+.step,
+.dots {
+  display: grid;
+  place-items: center;
+  min-width: 38px;
+  min-height: 38px;
+  padding: 0 0.6rem;
+  border: 1px solid var(--border);
+  border-radius: 9px;
+  background: var(--surface);
+  color: var(--text);
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.page:hover:not(.current),
+.step:hover:not(:disabled) {
+  border-color: var(--primary);
+  color: var(--primary);
+}
+
+.current {
+  background: var(--primary);
+  border-color: var(--primary);
+  color: #fff;
+}
+
+.step:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+.dots {
+  border: 0;
+  background: transparent;
+  color: var(--text-muted);
+}
+
+@media (max-width: 560px) {
+  .step {
+    font-size: 0.75rem;
+  }
+}
